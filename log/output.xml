@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.2 on win32)" generated="2026-05-14T21:43:45.555149" rpa="false" schemaversion="5">
+<suite id="s1" name="test 6 API testing" source="C:\python32-38\RobotFrameworks\robotUI\tests\test_6_API_testing.robot">
+<test id="s1-t1" name="Test_Case_1" line="6">
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-05-14T21:43:45.739848" level="INFO">&amp;{data} = { Name=Madhu | Phone=7730038541 | place=Hyderabad }</msg>
+<var>&amp;{data}</var>
+<arg>Name=Madhu</arg>
+<arg>Phone=7730038541</arg>
+<arg>place=Hyderabad</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2026-05-14T21:43:45.739335" elapsed="0.002288"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${data}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-14T21:43:45.741820" elapsed="0.000340"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${data}</arg>
+<arg>Name</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="PASS" start="2026-05-14T21:43:45.742263" elapsed="0.000157"/>
+</kw>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2026-05-14T21:43:45.742645" level="INFO">${phone} = 7730038541</msg>
+<var>${phone}</var>
+<arg>${data}</arg>
+<arg>Phone</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2026-05-14T21:43:45.742500" elapsed="0.000201"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-05-14T21:43:45.742947" level="INFO">7730038541</msg>
+<arg>${phone}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-05-14T21:43:45.742779" elapsed="0.000221"/>
+</kw>
+<status status="PASS" start="2026-05-14T21:43:45.738446" elapsed="0.004641"/>
+</test>
+<status status="PASS" start="2026-05-14T21:43:45.574978" elapsed="0.168471"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="test 6 API testing" id="s1" pass="1" fail="0" skip="0">test 6 API testing</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
