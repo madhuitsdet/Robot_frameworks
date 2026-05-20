@@ -26,7 +26,7 @@ ${phone_name}   Samsung Note 8
 Login with different credentials    ${username}    ${password}    # ← ONLY ONE test case like this!
     # Usually completely EMPTY body — or just a comment
     # DataDriver will create many real tests from CSV rows
-    # and call Test_case_1 with values from each row
+    # and call Test_case_1 with values from each rows
 
 *** Keywords ***
 Test_case_1
